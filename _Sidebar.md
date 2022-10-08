@@ -1,0 +1,1 @@
+> Я Туречка, пока что я не очень понимаю что тут надоделать, ноесли мне помогут я буду благодарна.I'm a Turechka, so far I don't really understand what to do here, but if they help me, I will be grateful.
